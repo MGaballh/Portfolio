@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071331">
+  <meta name="description"
+    content="Mohamed Gaballah — Junior Backend Developer building scalable Java backends and cloud-native systems with Spring Boot.">
+  <title>Mohamed Gaballah — Junior Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand header-brand" href="#home" aria-label="Mohamed Gaballah home">
+      <img class="brand-mark" src="assets/logo.png" alt="Mohamed Gaballah logo">
+      <span class="brand-name">MoGaballah<span>.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu"
+      aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-i="navHome">Home</a><a href="#about" data-i="navAbout">About</a><a href="#education"
+        data-i="navEducation">Education</a><a href="#skills" data-i="navSkills">Skills</a><a href="#experience"
+        data-i="navExperience">Experience</a><a href="#services" data-i="navServices">Services</a><a href="#projects"
+        data-i="navProjects">Projects</a><a href="#achievements" data-i="navAchievements">Achievements</a><a
+        href="#testimonials" data-i="navTestimonials">Testimonials</a>
+    </nav>
+    <div class="header-actions"><a class="header-contact" href="#contact"><span data-i="contactMe">CONTACT
+          ME</span><span class="contact-plane" aria-hidden="true"><svg viewBox="0 0 24 24">
+            <path d="M22 2 11 13"></path>
+            <path d="m22 2-7 20-4-9-9-4Z"></path>
+          </svg></span></a><button class="icon-button" id="languageToggle" aria-label="Switch language"
+        title="العربية / English"><svg class="globe-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+        </svg></button><button class="icon-button" id="themeToggle" aria-label="Toggle light and dark mode"
+        title="Toggle theme">☀️</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i="hello">HELLO, I'M</p>
+        <h1>Mohamed <span>Gaballah</span></h1>
+        <h2 data-i="role">Junior Java Backend Developer</h2>
+        <p>
+          I help businesses turn complex backend requirements into scalable, cloud-native Java microservices using
+          Docker and Kubernetes.
+        </p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects"><span data-i="viewWork">VIEW MY
+              WORK</span><span>→</span>
+          </a>
+          <a class="button secondary" href="assets/MG-CV.pdf" download="Mohamed_Gaballah_CV.pdf" id="downloadCv">
+            <span data-i="downloadCV">DOWNLOAD CV</span>
+            <span>↓</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait-frame"><img src="assets/personal.jpg" alt="Mohamed Gaballah" fetchpriority="high">
+          <div class="portrait-caption"><span class="status-dot"></span><span data-i="portraitCaption">Java &amp; Spring
+              Boot Backend</span></div>
+        </div>
+        <div class="floating-tag tag-java">☕ Java</div>
+        <div class="floating-tag tag-spring">✦ Spring Boot</div>
+        <div class="floating-tag tag-api">{ } REST APIs</div>
+      </div>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="aboutEyebrow">A GLANCE INSIDE</p>
+          <h2 data-i="aboutTitle">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-terminal">
+            <div class="terminal-top"><span></span><span></span><span></span><b>MohamedGaballah.java</b></div>
+            <pre><code><span class="code-purple">public class</span> <span class="code-blue">MohamedGaballah</span> {
+  <span class="code-purple">private String</span> role = <span class="code-green">"Junior Backend Developer"</span>;
+  <span class="code-purple">private String</span> university = <span class="code-green">"Menoufia University"</span>;
+  <span class="code-purple">private int</span> gradYear = <span class="code-orange">2027</span>;
+  <span class="code-purple">private String[]</span> stack = {
+    <span class="code-green">"Spring Boot"</span>, <span class="code-green">"RESTful APIs"</span>,
+    <span class="code-green">"Spring Security"</span>, <span class="code-green">"Clean Architecture"</span>
+  };
+  <span class="code-comment">// Strong logical thinking &amp; problem-solving</span>
+}</code></pre>
+            <div class="terminal-stats"><span><b>2027</b><small data-i="gradYear">GRAD
+                  YEAR</small></span><span><b>Java</b><small data-i="primary">PRIMARY
+                  STACK</small></span><span><b>Always</b><small data-i="motivated">MOTIVATED</small></span></div>
+          </div>
+
+          <div class="about-copy">
+            <h3 data-i="aboutTagline">Building scalable backend systems with Java &amp; Spring Boot.</h3>
+
+            <p data-i="aboutP1">
+              Every successful software relies on a rock-solid foundation. I'm a Junior Java Backend Developer based in
+              Egypt, currently studying at the Faculty of Computers and Information, Menoufia University (2023–2027). I
+              help businesses and startups build reliable, secure, and maintainable server-side applications.
+            </p>
+
+            <p data-i="aboutP2">
+              I help businesses turn complex backend requirements into scalable, cloud-native Java microservices using
+              Docker and Kubernetes. My technical arsenal includes Java, Spring Boot, RESTful APIs, PostgreSQL, JWT
+              authentication, and containerized deployments.
+            </p>
+
+            <p data-i="aboutP3">
+              During my internship at Tech Pioneers Hub, I focused on writing clean code, modular system design,
+              role-based access control, and bridging the gap between development and cloud operations. What makes me
+              different is my logical problem-solving approach — I don't just write endpoints; I focus on root-cause
+              diagnosis, system reliability, and maintainable software architecture.
+            </p>
+
+            <p data-i="aboutP4">
+              My goal is to reduce technical complexity and help teams build scalable software products while
+              continuously expanding my hands-on experience in Java backend development and cloud technologies.
+            </p>
+
+            <div class="about-pills">
+              <span>Java</span><span>Spring
+                Boot</span><span>Microservices</span><span>Docker</span><span>Kubernetes</span><span>REST
+                APIs</span><span>JWT</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section education-section" id="education">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="educationEyebrow">ACADEMIC BACKGROUND</p>
+          <h2 data-i="educationTitle">Education</h2>
+        </div>
+        <article class="education-card">
+          <div class="education-icon" aria-hidden="true">⌘</div>
+          <div class="education-content">
+            <div class="education-card-heading">
+              <div>
+                <p class="card-kicker" data-i="educationKicker">UNIVERSITY</p>
+                <h3 data-i="degree">B.Sc. Computer and Information Science Student</h3>
+              </div>
+              <span class="education-date" data-i="studyYears">2023 – 2027 (Expected)</span>
+            </div>
+            <p class="education-institution" data-i="educationInstitution">Faculty of Computers and Information · Menoufia University</p>
+            <p class="education-description" data-i="educationDescription">Building a strong foundation in programming, algorithms, data structures, databases, and software engineering — applied to Java backend development.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section skills-section" id="skills">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="skillsEyebrow">CORE COMPETENCIES</p>
+          <h2 data-i="skillsTitle">My Technical Stack</h2>
+          <p data-i="skillsSub">Languages, frameworks, tools, and engineering practices I work with.</p>
+        </div>
+        <div class="skill-tabs" role="tablist"><button class="skill-tab active" data-tab="technical" role="tab"
+            aria-selected="true" data-i="tabTechnical">TECHNICAL</button><button class="skill-tab" data-tab="soft"
+            role="tab" aria-selected="false" data-i="tabSoft">SOFT SKILLS</button><button class="skill-tab"
+            data-tab="languages" role="tab" aria-selected="false" data-i="tabLanguages">LANGUAGES</button></div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="content-section experience-section" id="experience">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="experienceEyebrow">CAREER PROGRESS</p>
+          <h2 data-i="experienceTitle">Work Experience</h2>
+          <p data-i="experienceSub">Internship and academic milestones shaping my backend engineering journey.</p>
+        </div>
+        <article class="experience-card">
+          <div class="experience-rail"><span class="rail-dot"></span><span class="rail-line"></span></div>
+          <div class="experience-main">
+            <div class="experience-head">
+              <div>
+                <p class="card-kicker" data-i="internshipKicker">INTERNSHIP</p>
+                <h3 data-i="projectManager">Project Manager</h3>
+                <p class="company">PureSoft · <span data-i="internshipKicker">Internship</span></p>
+                <p class="experience-location" data-i="puresoftLocation">Shebin El Kom, Al Minufiyah, Egypt · On-site
+                </p>
+              </div>
+              <span class="date-chip" data-i="puresoftDate">Aug 2026 – Sep 2026 · 2 mos</span>
+            </div>
+            <div class="challenge-grid">
+              <div>
+                <h4 data-i="challenge">CHALLENGE</h4>
+                <p data-i="puresoftChallenge">Coordinate planning, sprint work, releases, and reporting throughout a
+                  project lifecycle.</p>
+              </div>
+              <div>
+                <h4 data-i="action">ACTION</h4>
+                <p data-i="puresoftAction">Applied Agile and Scrum practices through project planning, user stories,
+                  sprint management, estimation, releases, workflow automation, and performance reporting.</p>
+              </div>
+              <div>
+                <h4 data-i="result">RESULT</h4>
+                <p data-i="puresoftResult">Built hands-on experience applying Agile and Scrum practices across planning,
+                  execution, release, and reporting.</p>
+              </div>
+            </div>
+            <div class="tag-list"><span>Project Management</span><span>Jira
+                Align</span><span>Agile</span><span>Scrum</span></div>
+          </div>
+        </article>
+        <article class="experience-card">
+          <div class="experience-rail"><span class="rail-dot"></span><span class="rail-line"></span></div>
+          <div class="experience-main">
+            <div class="experience-head">
+              <div>
+                <p class="card-kicker" data-i="internshipKicker">INTERNSHIP</p>
+                <h3 data-i="internshipTitle">Backend Developer Intern</h3>
+                <p class="company">Tech Pioneers Hub</p>
+              </div><span class="date-chip" data-i="backendTrainingDate">Jun 2025 – Oct 2025 · 5 mos</span>
+            </div>
+            <div class="challenge-grid">
+              <div>
+                <h4 data-i="challenge">CHALLENGE</h4>
+                <p data-i="challengeText">Complex application layers made debugging and access control important parts
+                  of building a reliable backend.</p>
+              </div>
+              <div>
+                <h4 data-i="action">ACTION</h4>
+                <p data-i="experienceAction">Implemented a secure layered architecture with role-based access control
+                  and centralized exception handling, applying modular design and separation of concerns.</p>
+              </div>
+              <div>
+                <h4 data-i="result">RESULT</h4>
+                <p data-i="experienceResult">Improved maintainability and system reliability while reducing debugging
+                  time across application layers.</p>
+              </div>
+            </div>
+            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>RBAC</span><span>Layered
+                Architecture</span><span>Exception Handling</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section services-section" id="services">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="servicesEyebrow">WHAT I OFFER</p>
+          <h2 data-i="servicesTitle">Technical Services</h2>
+          <p data-i="servicesSub">Backend solutions built on clean architecture, secure APIs, and maintainable code.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">{ }</div>
+            <h3 data-i="service1Title">Java Backend Development</h3>
+            <p data-i="service1Text">Build REST APIs and backend services with Java and Spring Boot, using clear layers
+              and maintainable patterns.</p>
+            <ul>
+              <li data-i="service1a">Spring Boot API development</li>
+              <li data-i="service1b">Authentication and authorization</li>
+              <li data-i="service1c">Centralized error handling</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">▤</div>
+            <h3 data-i="service2Title">Database Design</h3>
+            <p data-i="service2Text">Design relational schemas and data workflows with PostgreSQL or MySQL, with a focus
+              on integrity and clear migrations.</p>
+            <ul>
+              <li data-i="service2a">Relational schema design</li>
+              <li data-i="service2b">SQL query development</li>
+              <li data-i="service2c">Database migrations</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⌘</div>
+            <h3 data-i="service3Title">API Integration</h3>
+            <p data-i="service3Text">Develop and integrate RESTful services with consistent JSON handling and practical
+              validation.</p>
+            <ul>
+              <li data-i="service3a">REST endpoint design</li>
+              <li data-i="service3b">Request validation</li>
+              <li data-i="service3c">API documentation</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">◈</div>
+            <h3 data-i="service4Title">Clean Architecture</h3>
+            <p data-i="service4Text">Structure codebases into focused modules that are easier to test, understand, and
+              extend.</p>
+            <ul>
+              <li data-i="service4a">Separation of concerns</li>
+              <li data-i="service4b">SOLID and clean code</li>
+              <li data-i="service4c">Unit testing foundations</li>
+            </ul>
+          </article>
+        </div>
+        <div class="pricing-cta">
+          <p data-i="pricingText">Pricing depends on project scope and requirements.</p><button class="button secondary"
+            id="pricingTrigger" data-i="pricingButton">DISCUSS A PROJECT</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section projects-section" id="projects">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="projectsEyebrow">CASE STUDIES</p>
+          <h2 data-i="projectsTitle">Featured Projects</h2>
+          <p data-i="projectsSub">Backend projects, explained through the problem, my role, the solution, tools, and
+            result.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img class="project-art project-art-image" src="assets/Digital Wallet System.png"
+              alt="Digital Wallet System project overview" loading="lazy" tabindex="0">
+            <div class="project-body">
+              <p class="card-kicker" data-i="projectKicker">PROJECT · JAVA / SPRING BOOT</p>
+              <h3 data-i="project1Title">Digital Wallet System</h3>
+              <p class="project-summary" data-i="project1Summary">A secure wallet backend for authentication, account
+                management, money transfers, virtual cards, and transaction history.</p>
+              <div class="project-detail"><b data-i="problemLabel">PROBLEM</b>
+                <p data-i="project1Problem">Financial operations need secure access, clear transaction records, and
+                  reliable handling of sensitive account actions.</p>
+              </div>
+              <div class="project-detail"><b data-i="roleLabel">MY ROLE</b>
+                <p data-i="project1Role">Designed and implemented the backend and more than 10 REST APIs for wallet and
+                  payment workflows.</p>
+              </div>
+              <div class="project-detail"><b data-i="solutionLabel">SOLUTION</b>
+                <p data-i="project1Solution">Added JWT authentication, role-based access, token blacklisting, wallet
+                  transfers, virtual card issuance, and transaction history with layered design and centralized
+                  exception handling.</p>
+              </div>
+              <div class="project-detail"><b data-i="resultLabel">RESULT</b>
+                <p data-i="project1Result">A maintainable API foundation for secure wallet operations and payment
+                  workflows.</p>
+              </div>
+              <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Spring
+                  Security</span><span>JWT</span><span>PostgreSQL</span></div><a class="project-link"
+                href="https://github.com/MGaballh/digital-wallet-system" target="_blank" rel="noreferrer"><span
+                  data-i="sourceCode">SOURCE CODE</span> ↗</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img class="project-art project-art-image" src="assets/project.png"
+              alt="Picture Publishing Services project overview" loading="lazy" tabindex="0">
+            <div class="project-body">
+              <p class="card-kicker" data-i="projectKicker2">PROJECT · JAVA / SPRING BOOT</p>
+              <h3 data-i="project2Title">Picture Publishing Services</h3>
+              <p class="project-summary" data-i="project2Summary">A role-based service for image submission, admin
+                review, approval, and controlled public sharing.</p>
+              <div class="project-detail"><b data-i="problemLabel">PROBLEM</b>
+                <p data-i="project2Problem">Image publishing needs an orderly review process and a clear way to handle
+                  approved and rejected submissions.</p>
+              </div>
+              <div class="project-detail"><b data-i="roleLabel">MY ROLE</b>
+                <p data-i="project2Role">Designed the role-based flow and backend handling for uploads, metadata,
+                  review, and access links.</p>
+              </div>
+              <div class="project-detail"><b data-i="solutionLabel">SOLUTION</b>
+                <p data-i="project2Solution">Implemented User/Admin roles, upload and metadata processing, rejection
+                  handling, and limited-access public links for approved images.</p>
+              </div>
+              <div class="project-detail"><b data-i="resultLabel">RESULT</b>
+                <p data-i="project2Result">A structured publishing workflow with controlled access to approved content.
+                </p>
+              </div>
+              <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST API</span><span>Clean
+                  Architecture</span></div><a class="project-link"
+                href="https://github.com/MGaballh/Picture-Publishing-Service" target="_blank" rel="noreferrer"><span
+                  data-i="sourceCode">SOURCE CODE</span> ↗</a>
+            </div>
+          </article>
+        </div>
+        <p class="project-note" data-i="projectNote">Project descriptions reflect the work listed in my CV. Screens
+          above are illustrative interface visuals.</p>
+      </div>
+    </section>
+
+    <section class="content-section achievements-section" id="achievements">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="achievementsEyebrow">CREDENTIALS</p>
+          <h2 data-i="achievementsTitle">Certifications &amp; Milestones</h2>
+          <p data-i="achievementsSub">Professional training and technical milestones across backend development and problem solving.</p>
+        </div>
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <img src="assets/springBoot.png" alt="Advanced Java and Spring Boot with Docker certificate from Tech Pioneers Hub" loading="lazy">
+            <div class="achievement-content">
+              <span class="card-kicker" data-i="certificate">CERTIFICATE</span>
+              <h3 data-i="springCertTitle">Advanced Java &amp; Spring Boot with Docker</h3>
+              <p class="achievement-issuer" data-i="springCertIssuer">Tech Pioneers Hub · Internship</p>
+              <p data-i="springCertText">Completed practical training in advanced Java, Spring Boot, and Docker.</p>
+              <div class="achievement-tags"><span>Java</span><span>Spring Boot</span><span>Docker</span></div>
+              <p class="achievement-date" data-i="springCertDate">Aug – Nov 2025</p>
+            </div>
+          </article>
+          <article class="achievement-card">
+            <img src="assets/icpc.png" alt="ICPC ECPC Qualifications Collegiate Programming Contest certificate" loading="lazy">
+            <div class="achievement-content">
+              <span class="card-kicker" data-i="milestone">MILESTONE</span>
+              <h3 data-i="icpcTitle">ICPC ECPC Qualifications · Honorable Mention</h3>
+              <p class="achievement-issuer" data-i="icpcIssuer">ICPC · Menoufia University</p>
+              <p data-i="icpcText">Earned an Honorable Mention at the 2024 ECPC Qualifications, Day 2.</p>
+              <div class="achievement-tags"><span data-i="tagAlgorithms">Algorithms</span><span data-i="tagDataStructures">Data Structures</span><span data-i="tagProblemSolving">Problem Solving</span></div>
+              <p class="achievement-date" data-i="icpcDate">July 2024</p>
+            </div>
+          </article>
+          <article class="achievement-card">
+            <img src="assets/personalBranding.png" alt="LinkedIn and Personal Branding Bootcamp certificate" loading="lazy">
+            <div class="achievement-content">
+              <span class="card-kicker" data-i="certificate">CERTIFICATE</span>
+              <h3 data-i="brandingTitle">LinkedIn &amp; Personal Branding Bootcamp</h3>
+              <p class="achievement-issuer" data-i="brandingIssuer">AMIT · 14-hour Bootcamp</p>
+              <p data-i="brandingText">Completed a 14-hour bootcamp focused on professional branding and LinkedIn presence.</p>
+              <div class="achievement-tags"><span>LinkedIn</span><span data-i="tagPersonalBranding">Personal Branding</span><span data-i="tagCommunication">Communication</span></div>
+              <p class="achievement-date" data-i="brandingDate">May 13–14, 2026 · 14 hours</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="tech-marquee" aria-label="Technologies I work with">
+      <div class="marquee-track"><span>JAVA</span><span>SPRING BOOT</span><span>SPRING SECURITY</span><span>REST
+          APIs</span><span>POSTGRESQL</span><span>MYSQL</span><span>JWT</span><span>JAVA</span><span>SPRING
+          BOOT</span><span>SPRING SECURITY</span><span>REST
+          APIs</span><span>POSTGRESQL</span><span>MYSQL</span><span>JWT</span></div>
+    </div>
+    <section class="content-section testimonials-section" id="testimonials">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="testimonialsEyebrow">WHAT PEOPLE SAY</p>
+          <h2 data-i="testimonialsTitle">Testimonials</h2>
+          <p data-i="testimonialsSub">Feedback from real teammates and collaborators.</p>
+        </div>
+        <article class="testimonial-card">
+          <span class="testimonial-empty-icon" aria-hidden="true">✦</span>
+          <p data-i="testimonialsEmpty">Genuine testimonials will be added here when they are available.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow" data-i="contactEyebrow">GET IN TOUCH</p>
+          <h2 data-i="contactTitle">Let's Build Something</h2>
+          <p data-i="contactSub">Have a project, collaboration, or opportunity? Send me a message on WhatsApp.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 data-i="contactInfoTitle">Contact Information</h3><a href="mailto:mohamed.reda.gaballh@gmail.com"><span
+                class="contact-icon">✉</span><span><small>EMAIL</small><b>mohamed.reda.gaballh@gmail.com</b></span></a><a
+              href="tel:+201092084954"><span class="contact-icon">⌕</span><span><small data-i="phone">PHONE /
+                  WHATSAPP</small><b>+20 109 208 4954</b></span></a>
+            <div class="contact-place"><span class="contact-icon">⌖</span><span><small
+                  data-i="location">LOCATION</small><b>Cairo, Egypt</b></span></div>
+            <h3 class="connect-heading" data-i="connectTitle">Connect With Me</h3>
+            <div class="social-links"><a href="https://github.com/MGaballh" target="_blank" rel="noreferrer">GitHub
+                ↗</a><a href="https://www.linkedin.com/in/mohamed-gaballah-277460396/" target="_blank"
+                rel="noreferrer">LinkedIn ↗</a><a href="https://wa.me/201092084954" target="_blank"
+                rel="noreferrer">WhatsApp ↗</a></div>
+          </div>
+          <form class="contact-form" id="contactForm"><label for="name" data-i="formName">Full Name</label><input
+              id="name" name="name" autocomplete="name" required><label for="email" data-i="formEmail">Email
+              Address</label><input id="email" name="email" type="email" autocomplete="email" required><label
+              for="subject" data-i="formSubject">Subject</label><input id="subject" name="subject" required><label
+              for="message" data-i="formMessage">Message</label><textarea id="message" name="message" rows="4"
+              required></textarea><button class="button primary submit-button" type="submit"><span
+                data-i="sendWhatsApp">SEND VIA WHATSAPP</span> ↗</button>
+            <p class="form-hint" data-i="formHint">Your message will open in WhatsApp for you to review and send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><img class="brand-mark" src="assets/logo.png"
+            alt="Mohamed Gaballah logo"><span class="brand-name">MoGaballah<span>.</span></span></a>
+        <p class="eyebrow" data-i="footerKicker">LET'S CONNECT</p>
+        <p data-i="footerText">I'm open to backend development opportunities, freelance work, and collaborations on
+          useful software.</p>
+        <div class="social-links"><a href="https://github.com/MGaballh" target="_blank" rel="noreferrer">GitHub ↗</a><a
+            href="https://www.linkedin.com/in/mohamed-gaballah-277460396/" target="_blank" rel="noreferrer">LinkedIn
+            ↗</a><a href="https://wa.me/201092084954" target="_blank" rel="noreferrer">WhatsApp ↗</a></div>
+      </div>
+      <div class="footer-nav">
+        <p class="eyebrow" data-i="footerNav">EXPLORE</p><a href="#about" data-i="navAbout">About</a><a href="#skills"
+          data-i="navSkills">Skills</a><a href="#experience" data-i="navExperience">Experience</a><a href="#projects"
+          data-i="navProjects">Projects</a><a href="#contact" data-i="navContact">Contact</a>
+      </div>
+      <div class="footer-who">
+        <p class="eyebrow" data-i="whoAmI">WHO AM I?</p>
+        <p data-i="footerBio">I'm Mohamed Gaballah, a Junior Backend Developer focused on building secure, scalable Java
+          systems with Spring Boot.</p><a class="footer-mail"
+          href="mailto:mohamed.reda.gaballh@gmail.com">mohamed.reda.gaballh@gmail.com ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="section-shell"><span>© <span id="year"></span> Mohamed Gaballah</span><span data-i="builtWith">Built
+          with HTML, CSS &amp; JavaScript</span><a href="#home" data-i="backTop">BACK TO TOP ↑</a></div>
+    </div>
+  </footer>
+  <dialog class="pricing-dialog" id="pricingDialog"><button class="dialog-close" id="pricingClose"
+      aria-label="Close">×</button>
+    <p class="eyebrow" data-i="pricingEyebrow">PROJECT PRICING</p>
+    <h2 data-i="pricingTitle">Discuss your project</h2>
+    <p data-i="pricingDetail">Every project has a different scope. Share what you need and we can agree on a clear
+      estimate before work begins.</p><a class="button primary" href="https://wa.me/201092084954" target="_blank"
+      rel="noreferrer" data-i="pricingContact">CONTACT ME ON WHATSAPP ↗</a>
+  </dialog>
+  <dialog class="media-dialog" id="mediaLightbox"><button class="dialog-close" id="mediaClose"
+      aria-label="Close">×</button>
+    <div class="media-viewer" id="mediaViewer"></div>
+    <p id="mediaCaption"></p>
+  </dialog>
+</body>
+
+</html>
